@@ -224,6 +224,14 @@
   .offer ul{margin:0 0 20px;padding-left:20px}
   .offer li{margin-bottom:6px}
 
+  /* ---------- additional services ---------- */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:960px){ .services{grid-template-columns:1fr 1fr} }
+  @media (max-width:720px){ .services{grid-template-columns:1fr} }
+  .services .offer{display:flex;flex-direction:column}
+  .services .offer .btn{margin-top:auto;align-self:flex-start}
+  .services-note{text-align:center;color:var(--ink-soft);margin:24px 0 0;font-size:1.05rem}
+
   /* ---------- honest notes ---------- */
   .honest{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
   @media (prefers-color-scheme: dark){ .honest{background:#15164A} }
@@ -309,6 +317,58 @@
         "priceCurrency": "USD"
       },
       "description": "Built from scratch around your idea: your features, your flow, your first real version. $10,000 to $25,000.",
+      "url": "https://ashtona411.github.io/start-your-build-form/"
+    },
+    {
+      "@type": "Offer",
+      "name": "App Maintenance",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "299",
+        "priceCurrency": "USD",
+        "unitText": "month"
+      },
+      "description": "Ongoing care for a live app: monitoring, bug fixes, small improvements, and App Store listing upkeep. From $299/month.",
+      "url": "https://ashtona411.github.io/start-your-build-form/"
+    },
+    {
+      "@type": "Offer",
+      "name": "App Updates",
+      "priceCurrency": "USD",
+      "description": "New features and improvements shipped to an existing app, version by version. Quoted per update after a free review.",
+      "url": "https://ashtona411.github.io/start-your-build-form/"
+    },
+    {
+      "@type": "Offer",
+      "name": "Full App Development",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "10000",
+        "priceCurrency": "USD"
+      },
+      "description": "A complete app built from idea to App Store, front end and back end. From $10,000.",
+      "url": "https://ashtona411.github.io/start-your-build-form/"
+    },
+    {
+      "@type": "Offer",
+      "name": "App Revamp",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "3500",
+        "priceCurrency": "USD"
+      },
+      "description": "An existing app rebuilt or redesigned to a modern standard: new look, fixed flows, current iOS. From $3,500.",
+      "url": "https://ashtona411.github.io/start-your-build-form/"
+    },
+    {
+      "@type": "Offer",
+      "name": "App Testing — Break-It Audit",
+      "price": "750",
+      "priceCurrency": "USD",
+      "description": "We use the app hard, the way real users will, and hand back a report showing exactly what breaks and what to fix, in priority order. $750 flat, report included; fixes quoted separately.",
       "url": "https://ashtona411.github.io/start-your-build-form/"
     }
   ]
@@ -680,6 +740,50 @@
           <a class="btn btn-outline" href="https://ashtona411.github.io/start-your-build-form/">Scope a custom build</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ ADDITIONAL SERVICES ============ -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">More ways to work with us</p>
+        <h2>Additional Services</h2>
+        <p>Already have an app, or need more than a starting build? InnerG Studios can care for it, grow it, rebuild it, and stress-test it.</p>
+      </div>
+      <div class="services">
+        <div class="offer">
+          <h3>App Maintenance</h3>
+          <p class="price">from $299/month</p>
+          <p>Ongoing care for a live app: monitoring, bug fixes, small improvements, and App Store listing upkeep, so your app stays healthy month after month.</p>
+          <a class="btn btn-outline" href="https://ashtona411.github.io/start-your-build-form/">Start Your Build</a>
+        </div>
+        <div class="offer">
+          <h3>App Updates</h3>
+          <p class="price">Quoted per update</p>
+          <p>New features and improvements shipped to your existing app, version by version. Every update is quoted after a free review, so you know the cost before we build.</p>
+          <a class="btn btn-outline" href="https://ashtona411.github.io/start-your-build-form/">Start Your Build</a>
+        </div>
+        <div class="offer">
+          <h3>Full App Development</h3>
+          <p class="price">from $10,000</p>
+          <p>A complete app built from idea to App Store, front end and back end together, confirmed with you before code begins.</p>
+          <a class="btn btn-outline" href="https://ashtona411.github.io/start-your-build-form/">Start Your Build</a>
+        </div>
+        <div class="offer">
+          <h3>App Revamp</h3>
+          <p class="price">from $3,500</p>
+          <p>An existing app rebuilt or redesigned to a modern standard: a new look, fixed flows, and current iOS, without starting from zero.</p>
+          <a class="btn btn-outline" href="https://ashtona411.github.io/start-your-build-form/">Start Your Build</a>
+        </div>
+        <div class="offer">
+          <h3>App Testing — Break-It Audit</h3>
+          <p class="price">$750 flat</p>
+          <p>We use your app hard, the way real users will, and hand back a report showing exactly what breaks and what to fix, in priority order. Report included; fixes quoted separately.</p>
+          <a class="btn btn-outline" href="https://ashtona411.github.io/start-your-build-form/">Start Your Build</a>
+        </div>
+      </div>
+      <p class="services-note">Every service starts with a free review of your app or idea.</p>
     </div>
   </section>
 
